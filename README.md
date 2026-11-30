@@ -19,7 +19,7 @@
   <sub><sup>&#x2709;&#xFE0E;</sup> Corresponding authors (<a href="mailto:liwentong95@gmail.com">liwentong95@gmail.com</a>, <a href="mailto:cslzhang@comp.polyu.edu.hk">cslzhang@comp.polyu.edu.hk</a>). &nbsp;&nbsp; <sup>&Dagger;</sup> Work done during visiting in PolyU.</sub>
 </p>
 <p align="center">
-  <a href="https://arxiv.org/abs/XXXX.XXXXX"><img src="https://img.shields.io/badge/Paper-arXiv-B31B1B?style=flat&logo=arxiv&logoColor=white" alt="Paper"></a>&nbsp;
+  <a href="https://arxiv.org/abs/2611.36226"><img src="https://img.shields.io/badge/Paper-arXiv-B31B1B?style=flat&logo=arxiv&logoColor=white" alt="Paper"></a>&nbsp;
   <a href="https://huggingface.co/VCLab-PolyU/SA-MoD"><img src="https://img.shields.io/badge/Checkpoints-Hugging_Face-F2C94C?style=flat&logo=huggingface&logoColor=yellow" alt="Checkpoints"></a>&nbsp;
   <a href="https://huggingface.co/datasets/VCLab-PolyU/SA-MoD-41K"><img src="https://img.shields.io/badge/Training_Data-Hugging_Face-F2C94C?style=flat&logo=huggingface&logoColor=yellow" alt="Training Data"></a>
   
@@ -30,9 +30,9 @@
 
 ## 📌 Quick Links
 
-[News](#-news) · [Highlights](#-highlights) · [Pipeline](#-pipeline) · [Performance](#-performance) · [Code Layout](#-code-layout) · [Setup](#-setup)
+[News](#-news) · [Highlights](#-highlights) · [Pipeline](#-pipeline) · [Performance](#-performance) · [Code Layout](#-code-layout) · [Setup](#-setup) · [Models and Checkpoints](#-models-and-checkpoints)
 
-[Models and Checkpoints](#-models-and-checkpoints) · [Datasets](#-datasets) · [Training](#-training) · [Evaluation](#-evaluation) · [Citation](#-citation) · [Acknowledgements](#-acknowledgements)
+[Datasets](#-datasets) · [Training](#-training) · [Evaluation](#-evaluation) · [Contact](#-contact) · [Citation](#-citation) · [Acknowledgements](#-acknowledgements)
 
 If you find this repo useful, a star ⭐ would be greatly appreciated.
 
@@ -363,16 +363,23 @@ bash scripts/eval/video_eval/qwen3_5_video.sh
 EVAL_ORIGINAL=1 bash scripts/eval/video_eval/integrated_eval.sh
 ```
 
+## 📬 Contact
+
+If you have any questions or suggestions, please feel free to contact: bairui.li@connect.polyu.hk.
+
 ## 📖 Citation
 
 If you find SA-MoD helpful in your research, please consider citing our paper:
 
 ```bibtex
-@article{li2026samod,
-  title   = {Sparsity-Adaptive Mixture-of-Depth for Efficient Vision-Language Models},
-  author  = {Li, Bairui and Wei, Xinyu and Liu, Xuyang and Zhang, Jinrui and Qi, Zhiyuan and Wang, Zeqing and Li, Wentong and Zhang, Lei},
-  journal = {arXiv preprint arXiv:<ARXIV_ID>},
-  year    = {2026}
+@misc{li2026sparsityadaptivemixtureofdepthefficientvisionlanguage,
+      title={Sparsity-Adaptive Mixture-of-Depth for Efficient Vision-Language Models},
+      author={Bairui Li and Xinyu Wei and Xuyang Liu and Jinrui Zhang and Zhiyuan Qi and Zeqing Wang and Wentong Li and Lei Zhang},
+      year={2026},
+      eprint={2611.36226},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2611.36226},
 }
 ```
 
